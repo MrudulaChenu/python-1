@@ -1,1 +1,50 @@
-why python
+name="madhu"
+age=22
+print("name:",name,"age:",age)
+print("hello")
+# text output
+print("Hello, World!")
+# numbers
+print(123)
+print(3.14)
+print("Day", 1, "Practice")
+name = "Pavithra+"
+day = 1
+print("My name is", name, "and this is Day", day)
+# Printing math results
+print("2 + 3 =", 2 + 3)
+print("10 / 2 =", 10 / 2)
+# lists
+fruits = ["apple", "banana", "cherry"]
+print("Fruits list:", fruits)
+# boolean values
+print(True)
+print(False)
+
+# Printing with string concatenation
+print("Python" + " " + "Practice")
+
+# Printing repeated strings
+print("Hello! " * 3)
+
+# Printing dictionary
+student = {"name": "Anush", "age": 20, "course": "Python"}
+print("Student info:", student)
+
+# Printing with formatting using format()
+print("My name is {} and I am {} years old.".format(student["name"], student["age"]))
+
+# Printing with alignment
+print("{:<10} {:>10}".format("Left", "Right"))
+print("{:^20}".format("Centered"))
+
+# Printing with separators
+print("apple", "banana", "cherry", sep=" | ")
+
+# Printing with end parameter
+print("This is line 1", end=" ... ")
+print("and continues on the same line")
+
+# Printing special characters
+print("Quotes: \"Double\" and 'Single'")
+print("Backslash: \\ Example")
